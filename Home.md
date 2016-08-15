@@ -1,5 +1,5 @@
 Welcome to the McCLIM wiki!
 
-## Common Lisp applications
+## CLIM applications
 
 https://github.com/heshrobe/josh-dist/tree/master/clim-env
