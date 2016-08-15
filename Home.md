@@ -15,3 +15,5 @@ Welcome to the McCLIM wiki!
 * https://github.com/robert-strandh/Second-Climacs
 
 * https://github.com/heshrobe/josh-dist/tree/master/clim-env
+
+* https://github.com/fredokun/cl-jupyter
