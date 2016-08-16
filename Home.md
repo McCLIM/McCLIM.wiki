@@ -52,9 +52,6 @@ All the above would be great to have, and making visible progress doesnt take lo
 
 Disclaimer: I work at a company that has implemented all of the above, and my views are just based on my perception of how much work it seemed to take with a fulltime effort with very smart people (Just so I don't sound super vain, I am not one of those folks working on the UI/UX engine)
 ```
-### Sample applications
-
-"One thing is also a mostly empty default application, which has all the basic things (win, menu, ), but does nothing real."
 
 ### IDE for Common Lisp
 
