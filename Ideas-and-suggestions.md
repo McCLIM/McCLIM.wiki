@@ -1,5 +1,3 @@
-Welcome to the McCLIM wiki!
-
 ## Ideas and suggestions
 
 [Reddit thread](https://www.reddit.com/r/lisp/comments/4xsnfd/road_map_for_mcclim_ask_for_suggestionscomments/)
