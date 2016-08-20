@@ -1,3 +1,5 @@
+Moved from https://github.com/robert-strandh/McCLIM/issues/43.
+
 But until that glorious day (req: cl-html-parse)
 ```common-lisp
 ;;; Download clim spec 
