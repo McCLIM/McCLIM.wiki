@@ -35,3 +35,9 @@ idea that the frame sheet should be a SHEET-MUTE-REPAINTING-MIXIN...
 SHEET-MUTE-REPAINTING-MIXIN if the host is in charge of rendering the
 actual border (such as on X windows, MS Windows, et cetera), thus
 bouncing the rendering of the body to the UI thread.
+
+<nyef> ... Do the repainting mixins need to be applied to all sheets, or just mirrored sheets?
+
+<nyef> And I think that my answer is "yes, they do", because REPAINT-SHEET is part of the protocol, REPAINT-SHEET is recursive, and the protocol is implemented by the mixins.
+
+<nyef> (Have to be applied to all sheets, that is.)
