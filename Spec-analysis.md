@@ -1,4 +1,4 @@
-### The CLIM II spec, section 8.4, for the repaint protocol is silly.
+### Section 8.4, for the repaint protocol is silly.
 
 < nyef> Ugh. The CLIM II spec, section 8.4, for the repaint protocol
 is silly.
