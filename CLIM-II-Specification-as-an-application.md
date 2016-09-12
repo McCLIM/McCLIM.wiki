@@ -8,7 +8,7 @@ But until that glorious day (req: cl-html-parse)
 
 (in-package cl-user)
 
-(ql:quickload '(puri cl-ppcre html-parse drakma))
+(ql:quickload '(puri cl-ppcre cl-html-parse drakma))
 
 (use-package 'puri)
 (use-package 'cl-ppcre)
