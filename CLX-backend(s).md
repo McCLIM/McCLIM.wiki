@@ -25,7 +25,7 @@ CLXv3 backend, created by @gas2serra, mirrors only the top-level panes:
 
 ## CLX-fb
 
-Also created by @gas2serra backend working on top of a frame-buffer. Warning – very slow, but its a working proof of concept code. ():
+Also created by @gas2serra backend working on top of a frame-buffer. Warning – very slow, but its a working proof of concept:
 
 ```common-lisp
 (ql:quickload 'mcclim-clx-fb)
