@@ -14,7 +14,7 @@ cygwin/x11; the key steps to make it work:
 
 ## CLXv3
 
-CLXv3 backend created by @gas2serra mirrora only the top-level panes:
+CLXv3 backend, created by @gas2serra, mirrors only the top-level panes:
 
 ```common-lisp
 (ql:quickload :mcclim-clxv3/pretty)
