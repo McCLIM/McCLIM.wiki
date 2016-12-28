@@ -22,3 +22,13 @@ CLXv3 backend, created by @gas2serra, mirrors only the top-level panes:
     (CLIM-DEMO:DEMODEMO))
 
 ```
+
+### CLX-fb
+
+Also created by @gas2serra backend working on top of a frame-buffer. Warning – very slow, but its a working proof of concept code. ():
+
+```common-lisp
+(ql:quickload 'mcclim-clx-fb)
+(let ((clim:*default-server-path*  '(:clx-fb )))
+    (CLIM-DEMO:DEMODEMO))
+```
