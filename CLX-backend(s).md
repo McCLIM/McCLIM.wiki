@@ -29,6 +29,6 @@ Also created by @gas2serra backend working on top of a frame-buffer. Warning –
 
 ```common-lisp
 (ql:quickload 'mcclim-clx-fb)
-(let ((clim:*default-server-path*  '(:clx-fb )))
+(let ((clim:*default-server-path*  '(:clx-fb)))
     (CLIM-DEMO:DEMODEMO))
 ```
