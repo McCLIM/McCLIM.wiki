@@ -12,23 +12,13 @@ cygwin/x11; the key steps to make it work:
 5. run (clim-demo::demodemo)
 6. when prompted, continue with "Retry with alternate truetype font path" and provide c:/cygwin/usr/share/fonts/dejavu/DejaVuSans.ttf path
 
-## CLXv2
+## CLXv3
 
-CLXv2 backend created by @gas2serra can mirror all, some or none (except the top-level pane) sheets:
+CLXv3 backend created by @gas2serra mirrora only the top-level panes:
 
 ```common-lisp
-(let ((clim:*default-server-path*  '(:clxv2 :mirroring :all-basic-panes)))
+(ql:quickload :mcclim-clxv3/pretty)
+(let ((clim:*default-server-path*  '(:clxv3 )))
     (CLIM-DEMO:DEMODEMO))
 
-(let ((clim:*default-server-path*  '(:clxv2 :host ""
-                       :protocol :unix
-                       :display-id 0
-                       :mirroring :gadgets)))
-    (CLIM-DEMO:DEMODEMO))
-
-(let ((clim:*default-server-path*  '(:clxv2 :host ""
-                       :protocol :unix
-                       :display-id 0
-                       :mirroring :none)))
-    (CLIM-DEMO:DEMODEMO))
 ```
