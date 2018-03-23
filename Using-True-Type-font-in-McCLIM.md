@@ -14,6 +14,6 @@
 ```common-lisp
 You chose: #<STANDARD-TEXT-STYLE "trashco" "Regular" 48>
 ```
-5) You can then create the text-style with `(make-text-style "trashco" "Regular" 48)`.
+5) You can create the text-style with `(make-text-style "trashco" "Regular" 48)`. Arguments are case-sensitive and should not contain any extra white-space.
 ### Example Usage
 ![McCLIM ttf font](https://user-images.githubusercontent.com/10996250/37823631-0f624832-2eb0-11e8-87f8-541ba6b4afce.png)
