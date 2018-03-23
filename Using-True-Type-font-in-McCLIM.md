@@ -1,8 +1,8 @@
 ### Installing the .ttf font
 1) Load the McCLIM and check the value of the variable `mcclim-truetype:*truetype-font-path*`. This will return the directory where McCLIM will look for .ttf fonts.
-2) Copy the .ttf font to the directory returned by `mcclim-truetype:*truetype-font-path*`.
+2) Copy the .ttf font to the path `mcclim-truetype:*truetype-font-path*`.
 3) Load the `clim-examples` and run the `font-selector` demo.
-4) You should see the font you installed before in `Family` pane in `font-selector` demo.
+4) You should see the font you installed in `Family` pane of `font-selector` demo.
 ### Using the .ttf font
 1) Once installed, you could use these fonts directly to make text-styles:
 ```common-lisp
