@@ -22,6 +22,7 @@ You chose: #<STANDARD-TEXT-STYLE "trashco" "Regular" 48>
 ![McCLIM ttf font 1](https://user-images.githubusercontent.com/10996250/37823631-0f624832-2eb0-11e8-87f8-541ba6b4afce.png)
 # Bundling the .ttf fonts with your application
 When you are releasing your application for others to use, It is a good idea to bundle the .ttf fonts with your application. It can be done with following functions:
+>**FIXME**: Export following functions.
 
 <sup>**[Function]**</sup>   `mcclim-truetype::register-all-ttf-fonts` *port* *&optional (dir \*truetype-font-path\*)*
 ```
