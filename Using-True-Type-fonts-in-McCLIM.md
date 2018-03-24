@@ -33,7 +33,8 @@ You can call the above function with the `(find-port)`(which will give it the de
 <sup>**[Function]**</sup>   `mcclim-truetype::make-truetype-font` *port* *filename* *size*
 ```
 Loads the .ttf font given by `filename` and creates a text-style of given size.
-You can use '(find-port)' as port to give the default port.
-Use with caution (call it with sizes you need, do not just loop it on a range)
+You can use '(find-port)' as port to give the default port. `size` can be any 
+positive integer.
+Use with caution (call it with sizes you need, do not loop it on a range)
 as McCLIM has a limit of 65536 glyphs per display.
 ```
