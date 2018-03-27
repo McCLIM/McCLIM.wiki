@@ -12,16 +12,20 @@ cygwin/x11; the key steps to make it work:
 5. run `(clim-demo::demodemo)`
 6. when prompted, continue with "Retry with alternate truetype font path" and provide `c:/cygwin/usr/share/fonts/dejavu/DejaVuSans.ttf` path
 
-## CLXv3
+## Playing with mirroring configuration
 
-CLXv3 backend, created by @gas2serra, mirrors only the top-level panes:
+Based on @gas2serra work we have factored code which allows testing code with various mirroring configurations. `:full` means that each pane is mirrored (default), single means, that only top-level-sheet is mirrored and random is a testing function which picks panes to mirror randomly (but top-level-sheet-pane is always mirrored).
 
 ```common-lisp
 (ql:quickload :clim-examples)
-(ql:quickload :mcclim-clxv3/pretty)
-(let ((clim:*default-server-path*  '(:clxv3 )))
+(let ((clim:*default-server-path*  '(:clx :mirroring :full)))
     (CLIM-DEMO:DEMODEMO))
 
+(let ((clim:*default-server-path*  '(:clx :mirroring :single)))
+    (CLIM-DEMO:DEMODEMO))
+
+(let ((clim:*default-server-path*  '(:clx :mirroring :random)))
+    (CLIM-DEMO:DEMODEMO))
 ```
 
 ## CLX-fb
@@ -30,7 +34,6 @@ Also created by @gas2serra backend working on top of a frame-buffer. Warning –
 
 ```common-lisp
 (ql:quickload :clim-examples)
-(ql:quickload 'mcclim-clx-fb)
 (let ((clim:*default-server-path*  '(:clx-fb)))
     (CLIM-DEMO:DEMODEMO))
 ```
