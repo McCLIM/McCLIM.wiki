@@ -4,8 +4,8 @@ The CLX backend supports the use of alternative font rendering engines. McCLIM u
 
 The Truetype renderer has a numer of limitations, and because of this the `freetype` renderer was developed. It uses CFFI to call out to the Freetype, Harfbuzz and Fontconfig libraries which provides a more powerful implementation. The Freetype renderer has the following benefits compared to the Truetype renderer:
 
-* Ability to use more font formats, including OTF.
-* Better looking results.
+* Ability to use more font formats, including OTF
+* Better looking results
 * Support for subpixel sampling
 * Support for right-to-left text
 * Support for ligatures and complex font shaping
