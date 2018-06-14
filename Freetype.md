@@ -10,7 +10,7 @@ The Truetype renderer has a numer of limitations, and because of this the `freet
 * Support for right-to-left text
 * Support for ligatures and complex font shaping
 * Text can be transformed (rotation, resize, etc)
-* Find all system fonts since Fontconfig is used for matching
+* Can find all system fonts since Fontconfig is used for matching
 
 ## Installation
 
