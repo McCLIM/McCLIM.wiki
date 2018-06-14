@@ -16,7 +16,7 @@ The Truetype renderer has a numer of limitations, and because of this the `freet
 
 Currently the Freetype renderer is not activated by default, since it has a number of dependencies that may not be installed on all systems. The Freetype package will be installed if the symbol `:mcclim-ffi-freetype` is available in `*features*` at load time.
 
-To enable this permanently, add the following line to `$HOME/.sbclrc` (for SBCL, other Lisp implementation have a similar file):
+To enable this permanently, add the following line to `$HOME/.sbclrc` (for SBCL, other Lisp implementations have a similar file):
 
 ```
 (pushnew :mcclim-ffi-freetype *features*)
