@@ -12,11 +12,12 @@ CLDK (Common Lisp Drawing Kit) is a graphics toolkit written by Alessandro Serra
 4) Clone official [McCLIM](https://github.com/McCLIM/McCLIM) repository in quicklisp's local-projects directory.
 5) Clone CLDK from [https://github.com/gas2serra/cldk](https://github.com/gas2serra/cldk) in quicklisp's local-projects direcotry.
 6) Run SLIME and enter `(ql:register-local-projects)` to make sure all .asd's get registered.
-7) `(ql:quickload "mcclim-cldk/sdl2")`.
-8) `(ql:quickload "clim-examples")`.
-9)
+7) Evaluate following forms at the REPL.
+8) `(ql:quickload "mcclim-cldk/sdl2")`.
+9) `(ql:quickload "clim-examples")`.
+10)
 ```common-lisp
 (let ((clim:*default-server-path '(:sdl2-cldk :cldk-driver :sdl2)))
       (clim-demo:demodemo))
 ```
-10) If everything worked out, you should see McCLIM Demos window.
+11) If everything worked out, you should see McCLIM Demos window.
