@@ -1,7 +1,8 @@
-## CLX
+## Using CLX backend on Windows
 
-CLX backend depends on xserver running. It is possible to use McCLIM on Windows, but xserver has to be installed. It is reported to work with cygwin (with some kludges):
+CLX backend depends on xserver running. It is possible to use McCLIM on Windows, but xserver has to be installed:
 
+### with Cygwin/X11
 Most things appear to be OK under sbcl/win64 1.3.8 and
 cygwin/x11; the key steps to make it work:
 
@@ -11,6 +12,12 @@ cygwin/x11; the key steps to make it work:
 4. continue from cerror "McCLIM was unable to configure itself automatically using fontconfig..."
 5. run `(clim-demo::demodemo)`
 6. when prompted, continue with "Retry with alternate truetype font path" and provide `c:/cygwin/usr/share/fonts/dejavu/DejaVuSans.ttf` path
+
+### with Xming
+1. Install Xming from [https://sourceforge.net/projects/xming/](https://sourceforge.net/projects/xming/).
+2. Install DejaVu truetype fonts from [https://sourceforge.net/projects/dejavu/](https://sourceforge.net/projects/dejavu/).
+3. You have to lauch Xming and make sure the X server is running before runnning any McCLIM application.
+4. You should be able to load and run demos now. 
 
 ## Playing with mirroring configuration
 
