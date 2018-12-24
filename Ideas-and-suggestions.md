@@ -58,3 +58,5 @@ Disclaimer: I work at a company that has implemented all of the above, and my vi
 * https://github.com/heshrobe/josh-dist/tree/master/clim-env
 
 * https://github.com/fredokun/cl-jupyter
+
+* https://www.cs.cmu.edu/Groups/AI/lang/lisp/gui/clim/clib/0.html (CLIB, see https://dl.acm.org/citation.cfm?id=163116)
