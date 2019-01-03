@@ -1,3 +1,30 @@
+### Default text style and the style inheritance
+
+* 10.1 Medium Components
+* 11.1 Text Styles
+* 11.2 Text Style Binding Forms
+
+First an foremost: `*DEFAULT-TEXT-STYLE*` is a constant so it **can't** be
+modified. Fact that McCLIM allows that is the implementation quirk (not a
+feature). This constant is used as a default value for medium-default-textstyle
+(if none is specified when it is created). medium-default-text-style is
+setf-able. Name is in earmuffs and that is a bit misleading.
+
+We should either change the name to `+DEFAULT-TEXT-STYLE+` or change the
+specification and declare it being a special variable. I'm in favour of
+declaring it a variable.  This way we could influence created mediums when we
+start a frame by dynamically binding it in `RUN-FRAME-TOP-LEVEL`
+scope. Otherwise it is cumbersome to create sheet's medium with a specific
+initarg (via `MAKE-MEDIUM`).
+
+`with-text-{style,family,face}` temporarily binds medium's text-style (or one of
+its components) to a value specified by the programmer. In other words they are
+used for temporal augumentation of medium-text-style.
+
+`make-text-style` should fill NIL components from medium-draw-text (and if there
+are such - other text-operating medium methods), definetely not upfront because
+otherwise there would be no need to this medium component protocol whatsoever.
+
 ### Section 8.4, for the repaint protocol is silly.
 
 > redact this into more intelligible input
