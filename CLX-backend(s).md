@@ -37,7 +37,8 @@ Based on @gas2serra work we have factored code which allows testing code with va
 
 ## CLX-fb
 
-Also created by @gas2serra backend working on top of a frame-buffer. Warning – very slow, but its a working proof of concept:
+Also created by @gas2serra backend working on top of a frame-buffer. Warning –
+very slow, but its a working proof of concept:
 
 ```common-lisp
 (ql:quickload :clim-examples)

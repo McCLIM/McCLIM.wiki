@@ -1,5 +1,7 @@
 ### Section 8.4, for the repaint protocol is silly.
 
+> redact this into more intelligible input
+```
 < nyef> Ugh. The CLIM II spec, section 8.4, for the repaint protocol
 is silly.
 
@@ -41,3 +43,4 @@ bouncing the rendering of the body to the UI thread.
 < nyef> And I think that my answer is "yes, they do", because REPAINT-SHEET is part of the protocol, REPAINT-SHEET is recursive, and the protocol is implemented by the mixins.
 
 < nyef> (Have to be applied to all sheets, that is.)
+```
