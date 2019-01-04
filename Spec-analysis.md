@@ -85,7 +85,7 @@ Defines a queue-repaint method that calls queue-event.
 
 ```
 immediate-repainting-mixin
-Defines a queue-repaint method that calls handle-repaint.
+Defines a queue-repaint method that calls repaint-sheet.
 ```
 
 ```
