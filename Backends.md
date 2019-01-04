@@ -73,6 +73,10 @@ Package will probably change to `clim-extensions`, do not rely on it staying `cl
 
 Package will probably change to `clim-extensions`, do not rely on it staying `mcclim-raster-image`!
 
+## Null backend (no input / no output)
+
+This backend should be documented. Basically it is intended for headless
+applications with `execute-frame-command` called from the connected REPL.
 
 ## Common Lisp Drawing Kit (3rd party SDL2 backend)
 
