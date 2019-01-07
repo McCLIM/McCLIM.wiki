@@ -19,9 +19,9 @@ just the conclusion – we need to write the "why" part.
 
 Here are three takes at the 8.4 chapter "Repaint Protocol" analysis (in order of writing).
 
-[Alastair Bridgewater's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Alastair-Bridgewater)
-[Daniel Kochmański's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Daniel-Kochma%C5%84ski)
-[Robert Strandth's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Robert-Strandth)
+* [Alastair Bridgewater's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Alastair-Bridgewater)
+* [Daniel Kochmański's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Daniel-Kochma%C5%84ski)
+* [Robert Strandth's](https://github.com/McCLIM/McCLIM/wiki/8.4-Repaint-Protocol-by-Robert-Strandth)
 
 All three interpretations are different and can't be applied simultaneously.
 
