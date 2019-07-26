@@ -2,7 +2,7 @@
 
 https://en.wikipedia.org/wiki/Graphite_(SIL)
 
-Most notably it would be hard to replicate spaghetti harfbuzz specification so we could work with that.
+Most notably it would be hard to replicate spaghetti harfbuzz code so we could work with that.
 
 ## Ideas and suggestions
 
