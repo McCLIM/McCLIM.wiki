@@ -28,7 +28,7 @@ Note that many pieces of this puzzle were tackled by various people, so it will 
 Some related work and pointers:
 - https://github.com/McCLIM/McCLIM/issues/35 (this issue)
 - https://github.com/sharplispers/clx/issues/119 (clx issue with missing keysyms)
-- http://dbjergaard.github.io/posts/clx_extensions.html (analysis of what needs to be done)
+- https://github.com/stumpwm/stumpwm/wiki/International-Input-and-XKeyboard-Development (analysis of what needs to be done)
 - https://github.com/sharplispers/clx/pull/100
 - https://github.com/filonenko-mikhail/clx-xkeyboard
 - https://github.com/sharplispers/clx/pull/54 (mapping-notify – this is relevant to McCLIM integration - we'd need to handle it)
