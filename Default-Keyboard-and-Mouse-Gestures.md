@@ -28,9 +28,8 @@ Command delimiter:
 
 # textual-dialog
 
-* OK `:keystroke (#\[ :control)`
-* Exit `:keystroke (#\] :control)`
-* Abort `:keystroke (#\z :control)`
+* Exit ("OK" button) `:keystroke (#\[ :control)` or `(#\ENTER :meta)`
+* Abort ("Cancel" button) `:keystroke (#\] :control)` or `(#\g :control)`
 * Next `:keystroke (#\n :meta)`
 * Previous `:keystroke (#\p :meta)`
 
