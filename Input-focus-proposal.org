@@ -206,7 +206,8 @@ Implications:
 * Implementation
 
 For partial implementation (without next/prev/exit, forwarding
-keyboard events to the parent and visual indication).
+keyboard events to the parent and visual indication) see branch
+`improve-input-focus`.
 
 - port-frame-keyboard-input-focus interfaces get purged
 - stream-set-input-focus accepts any sheet for simplicity. It is
