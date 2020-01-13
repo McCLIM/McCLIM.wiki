@@ -176,6 +176,14 @@ any. IMO the latter is better.
    - analogously to 7
 9. Sheet may optionally switch the keyboard focus by its own means.
 
+*Alternative behavior*
+
+- top-level-sheet has the port focus
+- events are always distributed to a top-level-sheet
+- top-level-sheet dispatches the event-copy to its focused sheet
+
+That would allow to intercept gestures which activate /something/.
+
 *** Frames
 
 Frame window is represented by ~top-level-sheet-pane~ instance which
