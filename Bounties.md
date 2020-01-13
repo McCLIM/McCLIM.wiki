@@ -2,11 +2,6 @@ We have created a [bounty program](https://www.bountysource.com/teams/mcclim) su
 
 ## Active bounties
 
-### [[$600] drawing-tests: improve and refactor #580](https://github.com/McCLIM/McCLIM/issues/580)
-[bountysource link](https://www.bountysource.com/issues/65242857-drawing-tests-improve-and-refactor)
-
-Acceptance criteria are all listed in the ticket.
-
 ### [[$600] streams: make SEOS access thread-safe #585](https://github.com/McCLIM/McCLIM/issues/315)
 [bountysource link](https://www.bountysource.com/issues/65501924-600-streams-make-seos-access-thread-safe)
 
@@ -47,6 +42,13 @@ Some related work and pointers:
 
 ### [[$150] formatting-table: flowing text: the pane size is used instead of the column size #93](https://github.com/McCLIM/McCLIM/issues/93)
 [bountysource link](https://www.bountysource.com/issues/37966307-150-when-flowing-text-in-a-formatting-table-the-pane-size-is-used-instead-of-the-column-size)
+
+## Past bounties
+
+### ~~[[$600] drawing-tests: improve and refactor #580](https://github.com/McCLIM/McCLIM/issues/580)~~
+[bountysource link](https://www.bountysource.com/issues/65242857-drawing-tests-improve-and-refactor)
+
+Acceptance criteria are all listed in the ticket. **Paid out**
 
 ## Information and clarifications
 
