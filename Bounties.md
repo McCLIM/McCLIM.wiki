@@ -48,7 +48,7 @@ Some related work and pointers:
 ### ~~[[$600] drawing-tests: improve and refactor #580](https://github.com/McCLIM/McCLIM/issues/580)~~
 [bountysource link](https://www.bountysource.com/issues/65242857-drawing-tests-improve-and-refactor)
 
-Acceptance criteria are all listed in the ticket. **Paid out**
+Acceptance criteria are all listed in the ticket. **Paid out**.
 
 ## Information and clarifications
 
