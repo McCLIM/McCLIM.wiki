@@ -3,6 +3,10 @@
 * Annotatable CLIM Specification: http://bauhh.dyndns.org:8000/clim-spec/index.html
 * DUIM Reference: https://opendylan.org/documentation/duim-reference/
 
+## Geometry
+
+* https://ideolalia.com/2018/08/28/artifex.html
+
 ## Compositing
 
 * Alpha Compositing: https://ciechanow.ski/alpha-compositing/
