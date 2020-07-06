@@ -1,4 +1,4 @@
-## Specifications and Manual in the CLIM family
+## Specifications and Manuals in the CLIM family
 
 * Annotatable CLIM Specification: http://bauhh.dyndns.org:8000/clim-spec/index.html
 * DUIM Reference: https://opendylan.org/documentation/duim-reference/
