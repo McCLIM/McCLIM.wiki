@@ -6,3 +6,8 @@
 ## Compositing
 
 * Alpha Compositing: https://ciechanow.ski/alpha-compositing/
+
+## Themes and Design
+
+* Material Design: https://material.io/design/material-theming/overview.html
+
