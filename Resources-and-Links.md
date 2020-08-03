@@ -15,3 +15,6 @@
 
 * Material Design: https://material.io/design/material-theming/overview.html
 
+## General User Interface Design
+
+* https://lawsofux.com/
