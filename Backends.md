@@ -43,7 +43,7 @@ cygwin/x11; the key steps to make it work:
 
 1. Install Xming from [https://sourceforge.net/projects/xming/](https://sourceforge.net/projects/xming/).
 2. Install DejaVu truetype fonts from [https://sourceforge.net/projects/dejavu/](https://sourceforge.net/projects/dejavu/).
-3. You have to lauch Xming and make sure the X server is running before runnning any McCLIM application.
+3. You have to lauch Xming and make sure the X server is running before running any McCLIM application.
 4. You should be able to load and run demos now. 
 
 ## CLX framebuffer backend
