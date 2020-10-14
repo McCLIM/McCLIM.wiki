@@ -11,6 +11,11 @@
 
 * Alpha Compositing: https://ciechanow.ski/alpha-compositing/
 
+## Font and Typesetting
+
+* https://simoncozens.github.io/fonts-and-layout
+* https://practicaltypography.com/
+
 ## Themes and Design
 
 * Material Design: https://material.io/design/material-theming/overview.html
