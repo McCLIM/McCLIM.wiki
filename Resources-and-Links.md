@@ -3,6 +3,11 @@
 * Annotatable CLIM Specification: http://bauhh.dyndns.org:8000/clim-spec/index.html
 * DUIM Reference: https://opendylan.org/documentation/duim-reference/
 
+## Presentations
+
+* Original concept description (non-lisp): [Presentation Based User Interfaces](http://www.textfiles.com/bitsavers/pdf/mit/ai/aim/AITR-794.pdf) by Eugene C. Ciccarelli IV
+* McCLIM implementation overview: [An Implementation of CLIM Presentation Types](http://www.jucs.org/jucs_14_20/an_implementation_of_clim/jucs_14_20_3358_3369_moore.pdf) by Timothy Moore
+
 ## Geometry
 
 * https://ideolalia.com/2018/08/28/artifex.html
