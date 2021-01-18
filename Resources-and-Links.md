@@ -16,6 +16,7 @@
 
 * Alpha Compositing: https://ciechanow.ski/alpha-compositing/
 * XRender: https://keithp.com/~keithp/talks/usenix2001/xrender/
+* https://www.w3.org/TR/compositing-1/
 
 ## Font and Typesetting
 
