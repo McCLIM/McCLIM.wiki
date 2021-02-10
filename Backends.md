@@ -1,7 +1,7 @@
 
 ## CLX backend
 
-CLX backend depends on xserver running. It is possible to use McCLIM on Windows,
+The CLX backend depends on xserver running. It is possible to use McCLIM on Windows,
 but xserver has to be installed. On Linux (and other POSIX systems) X11 is often
 a default window server and there are no extra steps involved.
 
@@ -11,8 +11,8 @@ If you want to start hacking on the CLX backend it is worthwhile to read
 ### Mirroring configuration
 
 CLX's frame-manager may work with different mirroring strategies (full mirroring
-is a default one). In case of a single mirror only top-level-sheet is mirrored
-(like in CLX-fb backend). To experiment with mirroring try:
+is the default one). In the case of a single mirror only the top-level-sheet is mirrored
+(like in the CLX-fb backend). To experiment with mirroring try:
 
 ```common-lisp
 (ql:quickload :clim-examples)
@@ -30,7 +30,7 @@ is a default one). In case of a single mirror only top-level-sheet is mirrored
 ### on Windows with Cygwin/X11
 
 Most things appear to be OK under sbcl/win64 1.3.8 and
-cygwin/x11; the key steps to make it work:
+cygwin/x11; the key steps to make it work are:
 
 1. run sbcl with `DISPLAY=localhost:0` to avoid fallback
 2. run `startxwin -- -listen tcp`
@@ -39,7 +39,7 @@ cygwin/x11; the key steps to make it work:
 5. run `(clim-demo::demodemo)`
 6. when prompted, continue with "Retry with alternate truetype font path" and provide `c:/cygwin/usr/share/fonts/dejavu/DejaVuSans.ttf` path
 
-#### on Windows with Xming
+### on Windows with Xming
 
 1. Install Xming from [https://sourceforge.net/projects/xming/](https://sourceforge.net/projects/xming/).
 2. Install DejaVu truetype fonts from [https://sourceforge.net/projects/dejavu/](https://sourceforge.net/projects/dejavu/).
@@ -48,8 +48,8 @@ cygwin/x11; the key steps to make it work:
 
 ## CLX framebuffer backend
 
-Created by @gas2serra backend working on top of a frame-buffer. Warning – very
-slow, but its a working proof of concept:
+Created by @gas2serra, this is a backend working on top of a frame-buffer. Warning – very
+slow, but it is a working proof of concept:
 
 ```common-lisp
 (ql:quickload :clim-examples)
@@ -89,10 +89,10 @@ CLDK (Common Lisp Drawing Kit) is a graphics toolkit written by Alessandro Serra
 1) Make sure you have a working SBCL (only implementation tested), quicklisp, Emacs and SLIME setup.
 2) Get appropriate runtime SDL2 binary from [https://www.libsdl.org/download-2.0.php](https://www.libsdl.org/download-2.0.php). Then move the extracted SDL2.dll to the same folder where `sbcl.exe` is located.
 3) Install `DejaVu` fonts. Get it from [http://sourceforge.net/projects/dejavu/files/dejavu/2.37/dejavu-fonts-ttf-2.37.zip](http://sourceforge.net/projects/dejavu/files/dejavu/2.37/dejavu-fonts-ttf-2.37.zip) and put the extracted ttf fonts in `C:\Windows\Fonts\` directory.
-4) Clone official [McCLIM](https://github.com/McCLIM/McCLIM) repository in quicklisp's local-projects directory.
-5) Clone CLDK from [https://github.com/gas2serra/cldk](https://github.com/gas2serra/cldk) in quicklisp's local-projects direcotry.
+4) Clone the official [McCLIM](https://github.com/McCLIM/McCLIM) repository in quicklisp's local-projects directory.
+5) Clone CLDK from [https://github.com/gas2serra/cldk](https://github.com/gas2serra/cldk) in quicklisp's local-projects directory.
 6) Run SLIME and enter `(ql:register-local-projects)` to make sure all .asd's get registered.
-7) Evaluate following forms at the REPL.
+7) Evaluate the following forms at the REPL:-
 8) `(ql:quickload "mcclim-cldk/sdl2")`.
 9) `(ql:quickload "clim-examples")`.
 10)
@@ -100,7 +100,7 @@ CLDK (Common Lisp Drawing Kit) is a graphics toolkit written by Alessandro Serra
 (let ((clim:*default-server-path '(:sdl2-cldk :cldk-driver :sdl2)))
       (clim-demo:demodemo))
 ```
-11) If everything worked out, you should see McCLIM Demos window.
+11) If everything worked out, you should see the McCLIM Demos window.
 
 ## McCLIM Graphic Forms (3rd party alpha quality backend for Windows)
 
@@ -113,7 +113,7 @@ This backend has an associated bounty:
 
 Bitrotten source code for this backend has been removed from McCLIM with
 commit
-[196fbbaf4d179dc68c2c06751436dfd25454b8c4](https://github.com/McCLIM/McCLIM/commit/196fbbaf4d179dc68c2c06751436dfd25454b8c4). [Issue](https://github.com/McCLIM/McCLIM/issues/27) had
+[196fbbaf4d179dc68c2c06751436dfd25454b8c4](https://github.com/McCLIM/McCLIM/commit/196fbbaf4d179dc68c2c06751436dfd25454b8c4). [Issue #27](https://github.com/McCLIM/McCLIM/issues/27) had an
 associated $400 bounty with it – if anyone brings beagle back to life with
-acceptable quality this bounty will be reinstationated.
+acceptable quality this bounty will be reinstated.
 
