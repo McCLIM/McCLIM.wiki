@@ -26,6 +26,7 @@
 ## Text and Editing
 
 * https://lord.io/text-editing-hates-you-too/
+* https://gankra.github.io/blah/text-hates-you/
 
 ## Themes and Design
 
