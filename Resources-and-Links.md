@@ -23,6 +23,10 @@
 * https://simoncozens.github.io/fonts-and-layout
 * https://practicaltypography.com/
 
+## Text and Editing
+
+* https://lord.io/text-editing-hates-you-too/
+
 ## Themes and Design
 
 * Material Design: https://material.io/design/material-theming/overview.html
