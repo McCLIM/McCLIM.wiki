@@ -1,0 +1,7 @@
+* How to create a text editor pane
+  Add =(make-pane 'text-editor-pane)= to =:pane=, =:panes= or =:layouts= in your =define-application-frame=. For example -
+  #+BEGIN_SRC lisp
+    (clim:define-application-frame test () ()
+      (:layouts (default (clim:make-pane 'clim:text-editor-pane))))
+  #+END_SRC
+  
