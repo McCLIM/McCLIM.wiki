@@ -13,10 +13,10 @@
 
 * How to run McClim Apps and continue working in REPL
 
-Per JackDaniel on IRC, assuming your McClim App is called SUPERAPP:
+Per JackDaniel on IRC, assuming your McClim App is called SUPERAPP, you can start it in a separate thread with the following:
 
 #+BEGIN_SRC lisp
-(clim:find-application-frame 'superapp) will start it in a separate thread
+(clim:find-application-frame 'superapp) 
 
 ;; or
 
