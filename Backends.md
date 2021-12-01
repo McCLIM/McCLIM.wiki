@@ -46,6 +46,12 @@ cygwin/x11; the key steps to make it work are:
 3. You have to lauch Xming and make sure the X server is running before running any McCLIM application.
 4. You should be able to load and run demos now. 
 
+### on MacOS with XQuartz
+
+1. Should work mostly straight out the box, install XQuartz via https://www.xquartz.org
+2. Note that the META key does not work in CLIM applications unless you tick the following from XQuartz Preferences: "Option keys send Alt_L and Alt_R". I also had "Enable key equivalents under X11" unticked.
+3. If you get strange issues, restart both XQuartz and also your Lisp Image via M-x slime-restart-inferior-lisp
+
 ## CLX framebuffer backend
 
 Created by @gas2serra, this is a backend working on top of a frame-buffer. Warning – very
