@@ -22,6 +22,7 @@
 
 * https://simoncozens.github.io/fonts-and-layout
 * https://practicaltypography.com/
+* https://rtlstyling.com/posts/rtl-styling
 
 ## Text and Editing
 
