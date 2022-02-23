@@ -39,3 +39,16 @@ positive integer.
 Use with caution (call it with sizes you need, do not loop it on a range)
 as McCLIM has a limit of 65536 glyphs per display.
 ```
+
+# Future work
+
+## Shaping
+
+Currently the native render doesn't support font shaping. See (Freetype)[Freetype] for a library that incorporates Harfbuzz. Harfbuzz is not a possibility for the native renderer because the point is to not incorporate in it foreign libraries.
+
+There are a few choices:
+- translate HarfBuzz rules with automated tooling (difficulty: unknown)
+- implement OpenType (difficulty: hard)
+- implement (Graphite)[https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_about] (difficulty: unknown)
+
+Graphite is the only solution that is future proof - it encodes all shaping information along the font. So it is enough to implement the engine and leave installing fonts to the user. This technology is compatible with TTF (it adds a few new tables).
