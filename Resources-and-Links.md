@@ -10,7 +10,9 @@
 
 ## Command Processing
 
-* https://replit.com/@moudy/clui-demo
+* repl.it "CLUI"
+** Blog post: https://blog.replit.com/clui
+** Demo: https://replit.com/@moudy/clui-demo
 
 ## Geometry
 
