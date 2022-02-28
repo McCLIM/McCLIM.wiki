@@ -23,12 +23,12 @@
 * https://simoncozens.github.io/fonts-and-layout
 * https://practicaltypography.com/
 * https://rtlstyling.com/posts/rtl-styling
+* http://twardoch.github.io/test-fonts/varia/160413-EvenOddTT/
 
 ## Text and Editing
 
 * https://lord.io/text-editing-hates-you-too/
 * https://gankra.github.io/blah/text-hates-you/
-* http://twardoch.github.io/test-fonts/varia/160413-EvenOddTT/
 
 ## Themes and Design
 
