@@ -8,6 +8,10 @@
 * Original concept description (non-lisp): [Presentation Based User Interfaces](https://dspace.mit.edu/bitstream/handle/1721.1/41161/AI_WP_219.pdf) by Eugene C. Ciccarelli IV
 * McCLIM implementation overview: [An Implementation of CLIM Presentation Types](http://www.jucs.org/jucs_14_20/an_implementation_of_clim/jucs_14_20_3358_3369_moore.pdf) by Timothy Moore
 
+## Command Processing
+
+* https://replit.com/@moudy/clui-demo
+
 ## Geometry
 
 * https://ideolalia.com/2018/08/28/artifex.html
