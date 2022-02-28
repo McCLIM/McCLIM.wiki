@@ -11,8 +11,8 @@
 ## Command Processing
 
 * repl.it "CLUI"
-** Blog post: https://blog.replit.com/clui
-** Demo: https://replit.com/@moudy/clui-demo
+  * Blog post: https://blog.replit.com/clui
+  * Demo: https://replit.com/@moudy/clui-demo
 
 ## Geometry
 
