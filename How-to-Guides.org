@@ -11,16 +11,16 @@
       (:pane :text-editor :height 200 :width 600))
   #+END_SRC
 
-* How to run McClim Apps and continue working in REPL
+* How to start a CLIM application without blocking the REPL
 
-Per JackDaniel on IRC, assuming your McClim App is called SUPERAPP, you can start it in a separate thread with the following:
+Assuming your CLIM application is called =superapp=, you can start it in a separate thread with one of the following, and continue working in the same REPL.
 
 #+BEGIN_SRC lisp
 (clim:find-application-frame 'superapp) 
 
 ;; or
 
-(bt:make-thread (lambda () (run-application-frame 'thread))
+(bt:make-thread (lambda () (run-application-frame 'superapp))
 #+END_SRC
 
 * How to make a maximized application frame
