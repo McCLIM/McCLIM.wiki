@@ -22,3 +22,15 @@ Per JackDaniel on IRC, assuming your McClim App is called SUPERAPP, you can star
 
 (bt:make-thread (lambda () (run-application-frame 'thread))
 #+END_SRC
+
+* How to make a maximized application frame
+  Use =(graft-height (find-graft))= and =(graft-width (find-graft))= as values for =:height= and =:width=, e.g. -
+  #+BEGIN_SRC lisp
+  (in-package :clim-user)
+  (define-application-frame test () ()
+    (:pane :application
+           :height (graft-height (find-graft))
+           :width (graft-width (find-graft))))
+  (run-frame-top-level (make-application-frame 'test))
+  #+END_SRC
+  You can read more about grafts in the [[http://www.lispworks.com/documentation/lww42/CLIM-W/html/climguide-320.htm#pgfId-48566][CLIM User Guide]] or the [[http://bauhh.dyndns.org:8000/clim-spec/9-3.html#_472][CLIM 2 Specification]].
