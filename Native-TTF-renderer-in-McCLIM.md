@@ -52,3 +52,7 @@ There are a few choices:
 - implement [Graphite](https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_about) (difficulty: unknown)
 
 Graphite is the only solution that is future proof - it encodes all shaping information along the font. So it is enough to implement the engine and leave installing fonts to the user. This technology is compatible with TTF (it adds a few new tables).
+
+## Scaling
+
+There are multiple approaches to adaptable fonts. One is called [SDF fonts](https://github.com/ShoYamanishi/SDFont).
