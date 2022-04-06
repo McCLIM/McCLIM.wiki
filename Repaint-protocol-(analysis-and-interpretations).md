@@ -2,7 +2,7 @@ Note: these writeups are at least 4y old, this needs additional review - McCLIM 
 
 ### Repaint protocol by Alastair Bridgewater
 
-Takeouts:
+Takeouts _[summarized when moving the page -- jd 2022-04-06]_:
 - `queue-repaint` function is unnecessary
 - `quere-repaint` spec says that after reading repaint event call `handle-event` but far more likely semantics is to call `repaint-sheet`
 - `dispatch-repaint` is unspecified function that is mentioned multiple times
