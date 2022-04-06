@@ -29,7 +29,7 @@ Original text:
 < nyef> (Have to be applied to all sheets, that is.)
 ```
 
-### Repaint Protocol by Daniel Kochmański
+### Repaint Protocol by Daniel Kochmański [obsolete]
 
 _[I don't vouch for this section, my interpretation has changed in the meantime - correction tbd -- jd 2022-04-06]_
 
