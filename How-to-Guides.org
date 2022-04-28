@@ -34,3 +34,23 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
   (run-frame-top-level (make-application-frame 'test))
   #+END_SRC
   You can read more about grafts in the [[http://www.lispworks.com/documentation/lww42/CLIM-W/html/climguide-320.htm#pgfId-48566][CLIM User Guide]] or the [[http://bauhh.dyndns.org:8000/clim-spec/9-3.html#_472][CLIM 2 Specification]].
+
+* How to relax the presentation type matching in accept
+
+When accepting a type `(integer 0 18)` objects presented as `integer` are not sensitive, even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint we may use a translator (a side benefit is that it may be associated with a local command table without affecting other applications):
+
+```common-lisp
+(defmacro define-multipass-translator
+    (ptype &optional (command-table 'global-command-table))
+  (let ((name (alexandria:symbolicate 'multipass- ptype)))
+    `(define-presentation-translator ,name
+         (,ptype nil ,command-table
+                 :tester ((object context-type)
+                          (presentation-typep object context-type)))
+         (object context-type)
+       (values object context-type))))
+
+(define-multipass-translator integer self)
+```
+
+From now on in the command table self, objects that are typep to `(integer 0 18)` will be selectable.
