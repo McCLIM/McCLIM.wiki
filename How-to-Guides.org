@@ -50,7 +50,7 @@ When accepting a type `(integer 0 18)` objects presented as `integer` are not se
          (object context-type)
        (values object context-type))))
 
-(define-multipass-translator integer self)
+(define-multipass-translator integer my-command-table)
 ```
 
 From now on in the command table self, objects that are typep to `(integer 0 18)` will be selectable.
