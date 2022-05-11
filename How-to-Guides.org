@@ -1,4 +1,4 @@
-* How to create a text editor pane
+** How to create a text editor pane
   Add =(make-pane 'text-editor-pane)= to =:pane=, =:panes= or =:layouts= in your =define-application-frame= expression. For example -
   #+BEGIN_SRC lisp
     (clim:define-application-frame test () ()
@@ -11,7 +11,7 @@
       (:pane :text-editor :height 200 :width 600))
   #+END_SRC
 
-* How to start a CLIM application without blocking the REPL
+** How to start a CLIM application without blocking the REPL
 
 Assuming your CLIM application is called =superapp=, you can start it in a separate thread with one of the following, and continue working in the same REPL.
 
@@ -23,7 +23,7 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
 (bt:make-thread (lambda () (run-application-frame 'superapp))
 #+END_SRC
 
-* How to make a maximized application frame
+** How to make a maximized application frame
   Use =(graft-height (find-graft))= and =(graft-width (find-graft))= as values for =:height= and =:width=, e.g. -
   #+BEGIN_SRC lisp
   (in-package :clim-user)
@@ -35,7 +35,7 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
   #+END_SRC
   You can read more about grafts in the [[http://www.lispworks.com/documentation/lww42/CLIM-W/html/climguide-320.htm#pgfId-48566][CLIM User Guide]] or the [[http://bauhh.dyndns.org:8000/clim-spec/9-3.html#_472][CLIM 2 Specification]].
 
-* How to relax the presentation type matching in accept
+** How to relax the presentation type matching in accept
 
 When accepting a type `(integer 0 18)` objects presented as `integer` are not sensitive, even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint we may use a translator (a side benefit is that it may be associated with a local command table without affecting other applications):
 
@@ -54,3 +54,36 @@ When accepting a type `(integer 0 18)` objects presented as `integer` are not se
 ```
 
 From now on in the command table self, objects that are typep to `(integer 0 18)` will be selectable.
+
+** How to draw only the visible part of the application
+
+Sometimes the drawing routine is complicated. In that case we don't want to record all elements but rather redraw only the visible part of the screen, that is updated when scrolled. This snippet shows one possible way to do that. 
+
+```
+(in-package #:clim-user)
+
+(defclass my-fancy-record (climi::standard-displayed-output-record)
+  ())
+
+(defmethod replay-output-record ((record my-fancy-record) stream &optional region x y)
+  (declare (ignore x y))
+  (let ((ink (alexandria:random-elt (list +blue+ +red+ +yellow+ +green+ +cyan+ +grey+))))
+    (with-bounding-rectangle* (x1 y1 x2 y2) (pane-viewport-region stream)
+      (draw-rectangle* stream x1 y1 x2 y2 :ink +light-pink+)
+      (draw-rectangle* stream (+ x1 10) (+ y1 10 ) (- x2 10) (- y2 10) :ink ink))))
+
+(defun fancy-display (frame stream)
+  (declare (ignore frame))
+  (stream-add-output-record stream
+                            (make-instance 'my-fancy-record
+                                           :x1 0 :y1 0 :x2 800 :y2 600
+                                           :ink +black+
+                                           :clipping-region (make-rectangle* 0 0 800 600))))
+
+
+(define-application-frame partialxr ()
+  ()
+  (:pane :application :display-function 'fancy-display :display-time t))
+
+(find-application-frame 'partialxr)
+```
