@@ -87,3 +87,5 @@ Sometimes the drawing routine is complicated. In that case we don't want to reco
 
 (find-application-frame 'partialxr)
 ```
+
+*issue* replay-output-record may not be called when the window is resized (at least for the desired region), so this should be handled (probably) manually.
