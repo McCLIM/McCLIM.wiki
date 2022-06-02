@@ -6,7 +6,7 @@ but xserver has to be installed. On Linux (and other POSIX systems) X11 is often
 a default window server and there are no extra steps involved.
 
 If you want to start hacking on the CLX backend it is worthwhile to read
-[CLX manual chapter 1.2 "The X Window System"](https://common-lisp.net/project/cmucl/doc/clx/1_2_The_X_Window_System.html), it's short and clarifies some terminology.
+[CLX manual chapter 2.1 "The X Window System"](https://sharplispers.github.io/clx/The-X-Window-System.html), it's short and clarifies some terminology.
 
 ### Mirroring configuration
 
