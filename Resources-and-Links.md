@@ -37,12 +37,10 @@
 * https://lord.io/text-editing-hates-you-too/
 * https://gankra.github.io/blah/text-hates-you/
 
-## Themes and Design
-
-* Material Design: https://material.io/design/material-theming/overview.html
-
 ## General User Interface Design
 
+* Material Design: https://material.io/design/material-theming/overview.html
+* https://user-interface.io/how-to-design-almost-any-ui-element/
 * https://lawsofux.com/
 * LEGO User Interface Design https://www.designedbycave.co.uk/2020/LEGO-Interface-UX/
 
