@@ -14,6 +14,9 @@
   * Blog post: https://blog.replit.com/clui
   * Demo: https://replit.com/@moudy/clui-demo
 
+* Touch gesture recognition algorithm
+  * https://depts.washington.edu/acelab/proj/dollar/qdollar.html
+
 ## Geometry
 
 * https://ideolalia.com/2018/08/28/artifex.html
