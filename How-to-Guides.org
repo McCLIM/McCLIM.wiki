@@ -4,7 +4,7 @@
     (clim:define-application-frame test () ()
       (:layouts (default (clim:make-pane 'clim:text-editor-pane :height 200 :width 600))))
   #+END_SRC
-  
+
   In =:pane= or =:panes=, just specifying =:text-editor= suffices -
   #+BEGIN_SRC lisp
     (clim:define-application-frame test () ()
@@ -12,11 +12,10 @@
   #+END_SRC
 
 ** How to start a CLIM application without blocking the REPL
-
 Assuming your CLIM application is called =superapp=, you can start it in a separate thread with one of the following, and continue working in the same REPL.
 
 #+BEGIN_SRC lisp
-(clim:find-application-frame 'superapp) 
+(clim:find-application-frame 'superapp)
 
 ;; or
 
@@ -36,10 +35,9 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
   You can read more about grafts in the [[http://www.lispworks.com/documentation/lww42/CLIM-W/html/climguide-320.htm#pgfId-48566][CLIM User Guide]] or the [[http://bauhh.dyndns.org:8000/clim-spec/9-3.html#_472][CLIM 2 Specification]].
 
 ** How to relax the presentation type matching in accept
+When accepting a type =(integer 0 18)= objects presented as =integer= are not sensitive, even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint we may use a translator (a side benefit is that it may be associated with a local command table without affecting other applications):
 
-When accepting a type `(integer 0 18)` objects presented as `integer` are not sensitive, even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint we may use a translator (a side benefit is that it may be associated with a local command table without affecting other applications):
-
-```common-lisp
+#+BEGIN_SRC lisp
 (defmacro define-multipass-translator
     (ptype &optional (command-table 'global-command-table))
   (let ((name (alexandria:symbolicate 'multipass- ptype)))
@@ -51,15 +49,14 @@ When accepting a type `(integer 0 18)` objects presented as `integer` are not se
        (values object context-type))))
 
 (define-multipass-translator integer my-command-table)
-```
+#+END_SRC
 
-From now on in the command table self, objects that are typep to `(integer 0 18)` will be selectable.
+From now on in the command table self, objects that are typep to =(integer 0 18)= will be selectable.
 
 ** How to draw only the visible part of the application
+Sometimes the drawing routine is complicated. In that case we don't want to record all elements but rather redraw only the visible part of the screen, that is updated when scrolled. This snippet shows one possible way to do that.
 
-Sometimes the drawing routine is complicated. In that case we don't want to record all elements but rather redraw only the visible part of the screen, that is updated when scrolled. This snippet shows one possible way to do that. 
-
-```
+#+BEGIN_SRC lisp
 (in-package #:clim-user)
 
 (defclass my-fancy-record (climi::standard-displayed-output-record)
@@ -86,4 +83,4 @@ Sometimes the drawing routine is complicated. In that case we don't want to reco
   (:pane :application :display-function 'fancy-display :display-time t))
 
 (find-application-frame 'partialxr)
-```
+#+END_SRC
