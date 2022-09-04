@@ -16,9 +16,7 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
 
 #+BEGIN_SRC lisp
 (clim:find-application-frame 'superapp)
-
 ;; or
-
 (bt:make-thread (lambda () (run-application-frame 'superapp))
 #+END_SRC
 
@@ -35,7 +33,7 @@ Assuming your CLIM application is called =superapp=, you can start it in a separ
   You can read more about grafts in the [[http://www.lispworks.com/documentation/lww42/CLIM-W/html/climguide-320.htm#pgfId-48566][CLIM User Guide]] or the [[http://bauhh.dyndns.org:8000/clim-spec/9-3.html#_472][CLIM 2 Specification]].
 
 ** How to relax the presentation type matching in accept
-When accepting a type =(integer 0 18)= objects presented as =integer= are not sensitive, even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint we may use a translator (a side benefit is that it may be associated with a local command table without affecting other applications):
+When accepting a type such as =(integer 0 18)=, objects presented as =integer= are not sensitive even when the object falls in the mentioned range. This is because applicability is computed based on the presentation types first. To relax this constraint, we may use a translator. This has the benefit that it may be associated with a local command table, so it doesn't affect other applications.
 
 #+BEGIN_SRC lisp
 (defmacro define-multipass-translator
@@ -51,7 +49,7 @@ When accepting a type =(integer 0 18)= objects presented as =integer= are not se
 (define-multipass-translator integer my-command-table)
 #+END_SRC
 
-From now on in the command table self, objects that are typep to =(integer 0 18)= will be selectable.
+Now, within =my-command-table=, objects that are =typep= to =(integer 0 18)= will be selectable.
 
 ** How to draw only the visible part of the application
 Sometimes the drawing routine is complicated. In that case we don't want to record all elements but rather redraw only the visible part of the screen, that is updated when scrolled. This snippet shows one possible way to do that.
