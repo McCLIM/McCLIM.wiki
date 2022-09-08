@@ -1,0 +1,1 @@
+This page contains descriptions, AKA explanations for CLIM. To understand what content and style is suitable for this page, consult the [[https://diataxis.fr/][Diataxis Framework]].
