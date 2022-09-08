@@ -84,3 +84,12 @@ Sometimes the drawing routine is complicated. In that case we don't want to reco
 
 (find-application-frame 'partialxr)
 #+END_SRC
+
+** How to perform an action by clicking on an object
+1. Print the object as a presentation, usually via =with-output-as-presentation=.
+2. Define a command for the action, usually via =define-<frame>-command=.
+3. Define a presentation-to-command-translator using =define-presentation-to-command-translator=.
+
+If you wish to perform an action when the pointer is not on any object, supply =blank-area= as the =from-type= argument.
+
+See also the [[https://github.com/McCLIM/McCLIM/wiki/Understanding-CLIM#presentation-to-command-translators][description of presentation-to-command translators]]
