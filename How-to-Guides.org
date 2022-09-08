@@ -1,3 +1,5 @@
+This page contains how-to guides, AKA recipes for CLIM. To understand how to write one (and whether the content is suitable for how-to guides), consult the [[https://diataxis.fr/][Diataxis Framework]].
+
 ** How to create a text editor pane
   Add =(make-pane 'text-editor-pane)= to =:pane=, =:panes= or =:layouts= in your =define-application-frame= expression. For example -
   #+BEGIN_SRC lisp
