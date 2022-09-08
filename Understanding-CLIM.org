@@ -1,1 +1,8 @@
 This page contains descriptions, AKA explanations for CLIM. To understand what content and style is suitable for this page, consult the [[https://diataxis.fr/][Diataxis Framework]].
+
+* Presentation-to-command translators
+Presentation-to-command translators are used to execute a command when the user uses a certain gesture to interact with an object of a certain type. The object in question is automatically used as an argument to the command.
+
+/TODO - link to explanations of commands and gestures/
+
+For instance, a file manager in CLIM would probably display files and directories as presentation types. Such an application might also define a =visit= command to open a directory. To implement the common idiom of double-clicking on a directory to =visit= it, the file manager would define a presentation-to-command translator.
