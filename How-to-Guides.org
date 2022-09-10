@@ -13,14 +13,25 @@ This page contains how-to guides, AKA recipes for CLIM. To understand how to wri
       (:pane :text-editor :height 200 :width 600))
   #+END_SRC
 
-** How to start a CLIM application without blocking the REPL
-Assuming your CLIM application is called =superapp=, you can start it in a separate thread with one of the following, and continue working in the same REPL.
+** How to modify running CLIM applications
+1. If you use a REPL, you probably don't want it to be blocked when you start your CLIM application. This can be achieved in one of the following ways -
+   #+BEGIN_SRC lisp
+   (clim:find-application-frame 'my-frame)
+   ;; or
+   (bt:make-thread (lambda () (run-application-frame 'my-frame))
+   #+END_SRC
 
-#+BEGIN_SRC lisp
-(clim:find-application-frame 'superapp)
-;; or
-(bt:make-thread (lambda () (run-application-frame 'superapp))
-#+END_SRC
+   /TODO - link to reference entries for find-application-frame and run-application-frame/
+
+2. To update the application menu bar after evaluating a new command definition, use one of -
+   #+BEGIN_SRC lisp
+   (setf (frame-command-table *application-frame*) my-command-table)
+   ;; or (McCLIM-specific)
+   (let ((frame *application-frame*))
+     (climi::update-menu-bar (frame-menu-bar-pane frame)
+                             frame
+                             (frame-command-table frame))
+   #+END_SRC
 
 ** How to make a maximized application frame
   Use =(graft-height (find-graft))= and =(graft-width (find-graft))= as values for =:height= and =:width=, e.g. -
