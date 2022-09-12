@@ -103,4 +103,4 @@ Sometimes the drawing routine is complicated. In that case we don't want to reco
 
 If you wish to perform an action when the pointer is not on any object, supply =blank-area= as the =from-type= argument.
 
-See also the [[https://github.com/McCLIM/McCLIM/wiki/Understanding-CLIM#presentation-to-command-translators][description of presentation-to-command translators]]
+See also the [[https://github.com/McCLIM/McCLIM/wiki/Understanding-CLIM#presentation-to-command-translators][description of presentation-to-command translators]], and the [[https://github.com/McCLIM/McCLIM/blob/master/Examples/address-book.lisp][address book]], [[https://github.com/McCLIM/McCLIM/blob/master/Examples/puzzle.lisp][puzzle]], [[https://github.com/McCLIM/McCLIM/blob/master/Examples/checkers.lisp][checkers]], and [[https://github.com/McCLIM/McCLIM/blob/master/Examples/town-example.lisp][German towns]] examples.
