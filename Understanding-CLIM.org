@@ -6,3 +6,5 @@ Presentation-to-command translators are used to execute a command when the user 
 /TODO - link to explanations of commands and gestures/
 
 For instance, a file manager in CLIM would probably display files and directories as presentation types. Such an application might also define a =visit= command to open a directory. To implement the common idiom of double-clicking on a directory to =visit= it, the file manager would define a presentation-to-command translator.
+
+See also [[https://github.com/McCLIM/McCLIM/wiki/How-to-Guides#how-to-perform-an-action-by-clicking-on-an-object][How to perform an action by clicking on an object]], and the [[https://github.com/McCLIM/McCLIM/blob/master/Examples/address-book.lisp][address book]], [[https://github.com/McCLIM/McCLIM/blob/master/Examples/puzzle.lisp][puzzle]], [[https://github.com/McCLIM/McCLIM/blob/master/Examples/checkers.lisp][checkers]], and [[https://github.com/McCLIM/McCLIM/blob/master/Examples/town-example.lisp][German towns]] examples.
