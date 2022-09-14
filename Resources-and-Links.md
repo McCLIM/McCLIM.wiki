@@ -46,7 +46,7 @@
 * https://user-interface.io/how-to-design-almost-any-ui-element/
 * https://lawsofux.com/
 * LEGO User Interface Design https://www.designedbycave.co.uk/2020/LEGO-Interface-UX/
-* https://lakesare.brick.do/formalizing-tables-q0P4PEa2WqRg
+* Formalizing Tables https://lakesare.brick.do/formalizing-tables-q0P4PEa2WqRg
 
 ## Other tookits
 
