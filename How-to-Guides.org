@@ -25,7 +25,7 @@ This page contains how-to guides, AKA recipes for CLIM. To understand what conte
 
 2. To update the application menu bar after evaluating a new command definition, use one of -
    #+BEGIN_SRC lisp
-   (setf (frame-command-table *application-frame*) my-command-table)
+   (setf (frame-command-table (find-application-frame 'my-frame)) (find-command-table 'my-table))
    ;; or (McCLIM-specific)
    (let ((frame *application-frame*))
      (climi::update-menu-bar (frame-menu-bar-pane frame)
